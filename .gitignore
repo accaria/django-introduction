@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment
+venv/
+.env/
+.venv/
+env/
+ENV/
+*.env
+*.venv
+
+# Django / SQLite
+db.sqlite3
+*.log
+
+# Pipenv
+Pipfile.lock
+pip-wheel-metadata/
+
+# VS Code / IDE stuff
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Static / media (optional — only ignore if these are generated files)
+staticfiles/
+media/
